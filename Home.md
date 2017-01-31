@@ -6,5 +6,5 @@
 - [Basic reference](http://www.w3schools.in/java-tutorial/intro/)
 
 ## Sample Programs ##
-- [x] FizzBuzz
+- [x] [FizzBuzz](https://github.com/majtirur/Java_Android_Projects/blob/master/FizzBuzz.java)
 - [ ] Calculator
