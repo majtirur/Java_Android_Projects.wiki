@@ -5,6 +5,6 @@
 - [JavaPapers](http://javapapers.com/)
 - [Basic reference](http://www.w3schools.in/java-tutorial/intro/)
 
-Sample Programs
-* FizzBuzz
-* Calculator
+## Sample Programs ##
+- [x] FizzBuzz
+- [ ] Calculator
